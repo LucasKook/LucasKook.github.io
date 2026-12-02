@@ -9,9 +9,12 @@ from: markdown+emoji
     width: 100%;
   }
   td {
-    border-bottom: 1px solid #595959; /* horizontal lines */
-    padding: 6px;
-    vertical-align: mid;
+    border-bottom: 1px solid #dee2e6; /* same colour as the section header line (light theme) */
+    padding: 12px 8px;
+    vertical-align: top;
+  }
+  body.quarto-dark td {
+    border-bottom-color: rgb(67, 67, 67); /* same colour as the section header line (dark theme) */
   }
   td:first-child {
     border-left: none; /* no extra line at far left */
@@ -26,13 +29,25 @@ from: markdown+emoji
 <table>
 <tr>
     <td>
-**Apr 2026**
+**Dec 2026**
     </td>
     <td>
-      I'm excited to be joining the [Center for
+      New preprint :tada: [Reachability and Cutting Planes for Exact Graph
+      Learning](https://doi.org/10.48550/arXiv.2612.01523) is now on arXiv
+      with code available on
+      [GitHub](https://github.com/LucasKook/glip/releases/tag/cut-encoding-paper).
+      This is joint work with
+      [Søren Wengel Mogensen](https://soerenwengel.github.io/).
+    </td>
+</tr>
+<tr>
+    <td>
+**Sep 2026**
+    </td>
+    <td>
+      I started as a Tenure Track Assistant Professor at the [Center for
       Statistics](https://www.cbs.dk/en/research/departments/department-finance/center-statistics)
-      at [Copenhagen Business School](https://www.cbs.dk/en) as a Tenure Track
-      Assistant Professor in September 2026.
+      at [Copenhagen Business School](https://www.cbs.dk/en).
     </td>
 </tr>
 <tr>
@@ -120,36 +135,5 @@ using R package `deeptrafo`"](https://doi.org/https://doi.org/10.18637/jss.v111.
 accepted for publication in the Journal of Statistical Software.
 [Software](https://CRAN.R-project.org/package=deeptrafo) is available on CRAN.
     </td>
-</tr>
-<tr>
-    <td>
-**Mar 2024**
-    </td>
-    <td>
-I started my new role as Assistant Professor of Statistics at the Institute for
-      Statistics and Mathematics of the Vienna University for Economics and
-      Business.
-    </td>
-</tr>
-<tr>
-    <td>
-**Feb 2023**
-    </td>
-    <td>
-I successfully defended my PhD thesis titled "Deep Learning and Causal Inference
-with Transformation Models" at the University of Zurich, Switzerland.
-    </td>
-</tr>
-<tr>
-    <td>
-    **Jan 2023**
-    </td>
-    <td>
-    I acquired a postdoctoral mobility grant from the Swiss National Science
-Foundation for my proposal on [Distributional Instrumental Variables Estimation
-(DIVE)](https://data.snf.ch/grants/grant/214457). During the fellowship, I will
-be working with [Niklas Pfister](https://niklaspfister.github.io/) and [Jonas
-Peters](https://people.math.ethz.ch/~jopeters/) at the University of Copenhagen,
-starting March 2023. </td>
 </tr>
 </table>
