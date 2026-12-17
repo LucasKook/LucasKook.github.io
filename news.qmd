@@ -32,10 +32,14 @@ from: markdown+emoji
 **Dec 2026**
     </td>
     <td>
-      New preprint :tada: [Reachability and Cutting Planes for Exact Graph
-      Learning](https://doi.org/10.48550/arXiv.2612.01523) is now on arXiv
-      with code available on
-      [GitHub](https://github.com/LucasKook/glip/releases/tag/cut-encoding-paper).
+      Two new preprints :tada: [Reachability and Cutting Planes for Exact
+      Graph Learning](https://doi.org/10.48550/arXiv.2612.01523)
+      ([code](https://github.com/LucasKook/glip/releases/tag/cut-encoding-paper))
+      and [Exact Learning of Time Series Graphs via Integer
+      Programming](https://doi.org/10.48550/arXiv.2612.26653)
+      ([code](https://github.com/LucasKook/mu-glip)) are now on arXiv. Our
+      method, called GLIP, now offers faster and more scalable algorithms for
+      exact graph learning and also covers learning time series graphs that encode Granger causality.
       This is joint work with
       [Søren Wengel Mogensen](https://soerenwengel.github.io/).
     </td>
